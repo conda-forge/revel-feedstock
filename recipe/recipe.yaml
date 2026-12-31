@@ -35,7 +35,9 @@ tests:
       imports:
         - revel
       pip_check: true
-      python_version: ${{ python_min }}.*
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
 
 about:
   summary: Effortlessly spice up your terminal apps using colors, progressbars & more
