@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: revel
-  version: "0.10.0"
+  version: "0.10.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/revel-${{ version }}.tar.gz
-  sha256: 61ab6be76e8d213020d4b2d03504d259b61cd7db96255d7466b87c6654493128
+  sha256: 547380251a9e07ec6244afe7e11e437bb782d4959ec0af7f30415856c13f982c
 
 build:
   number: 0
